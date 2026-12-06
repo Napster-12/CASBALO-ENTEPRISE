@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Casbalo Enterprise logo">
+  <rect width="240" height="240" rx="48" fill="#0b0b0b"/>
+  <!-- horns -->
+  <path d="M52 46 C 56 76, 86 90, 120 90 C 154 90, 184 76, 188 46 C 176 62, 152 70, 120 70 C 88 70, 64 62, 52 46 Z" fill="#fff"/>
+  <!-- ears -->
+  <ellipse cx="62" cy="104" rx="22" ry="11" transform="rotate(-14 62 104)" fill="#fff"/>
+  <ellipse cx="178" cy="104" rx="22" ry="11" transform="rotate(14 178 104)" fill="#fff"/>
+  <!-- head -->
+  <path d="M76 76 H164 L154 168 H86 Z" fill="#fff"/>
+  <!-- eyes -->
+  <circle cx="99" cy="110" r="7" fill="#0b0b0b"/>
+  <circle cx="141" cy="110" r="7" fill="#0b0b0b"/>
+  <!-- muzzle -->
+  <rect x="78" y="146" width="84" height="48" rx="24" fill="#1f7a3e"/>
+  <circle cx="104" cy="170" r="6" fill="#0b0b0b"/>
+  <circle cx="136" cy="170" r="6" fill="#0b0b0b"/>
+</svg>
